@@ -1,6 +1,8 @@
 # Xcode
 #
 build/
+.build
+.DS_Store
 *.pbxuser
 !default.pbxuser
 *.mode1v3

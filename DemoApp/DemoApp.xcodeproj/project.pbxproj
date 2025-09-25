@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -11,15 +11,11 @@
 		9C2C93CC1ADBC44400C56262 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9C2C93CA1ADBC44400C56262 /* Main.storyboard */; };
 		9C2C93CE1ADBC44400C56262 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C2C93CD1ADBC44400C56262 /* Images.xcassets */; };
 		9C2C93D11ADBC44400C56262 /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9C2C93CF1ADBC44400C56262 /* LaunchScreen.xib */; };
-		9C5B83BD1B148EA7008F2E79 /* EAAnimationFuture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5B83BC1B148EA7008F2E79 /* EAAnimationFuture.swift */; };
-		9C9A05E11B13C3B80050DAEA /* RBBBlockBasedArray.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C9A05DE1B13C3B80050DAEA /* RBBBlockBasedArray.swift */; };
-		9C9A05E21B13C3B80050DAEA /* RBBLinearInterpolation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C9A05DF1B13C3B80050DAEA /* RBBLinearInterpolation.swift */; };
-		9C9A05E31B13C3B80050DAEA /* RBBSpringAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C9A05E01B13C3B80050DAEA /* RBBSpringAnimation.swift */; };
 		9CC6BED11B184C1200110DEB /* DemoLayerViewAnimationsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CC6BED01B184C1200110DEB /* DemoLayerViewAnimationsViewController.swift */; };
 		9CC6BED31B184FA300110DEB /* DemoSpringAnimationsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CC6BED21B184FA300110DEB /* DemoSpringAnimationsViewController.swift */; };
 		9CC6BED51B18527D00110DEB /* DemoChainsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CC6BED41B18527D00110DEB /* DemoChainsViewController.swift */; };
 		9CC6BED71B18554E00110DEB /* DemoMultipleAnimationsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CC6BED61B18554E00110DEB /* DemoMultipleAnimationsViewController.swift */; };
-		9CFE78B61B0FE544006DBC7A /* EasyAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CFE78B51B0FE544006DBC7A /* EasyAnimation.swift */; };
+		D3DB7C692E85D7030039628A /* EasyAnimation in Frameworks */ = {isa = PBXBuildFile; productRef = D3DB7C682E85D7030039628A /* EasyAnimation */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -29,15 +25,10 @@
 		9C2C93CB1ADBC44400C56262 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		9C2C93CD1ADBC44400C56262 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
 		9C2C93D01ADBC44400C56262 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LaunchScreen.xib; sourceTree = "<group>"; };
-		9C5B83BC1B148EA7008F2E79 /* EAAnimationFuture.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EAAnimationFuture.swift; sourceTree = "<group>"; };
-		9C9A05DE1B13C3B80050DAEA /* RBBBlockBasedArray.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RBBBlockBasedArray.swift; sourceTree = "<group>"; };
-		9C9A05DF1B13C3B80050DAEA /* RBBLinearInterpolation.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RBBLinearInterpolation.swift; sourceTree = "<group>"; };
-		9C9A05E01B13C3B80050DAEA /* RBBSpringAnimation.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RBBSpringAnimation.swift; sourceTree = "<group>"; };
 		9CC6BED01B184C1200110DEB /* DemoLayerViewAnimationsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DemoLayerViewAnimationsViewController.swift; sourceTree = "<group>"; };
 		9CC6BED21B184FA300110DEB /* DemoSpringAnimationsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DemoSpringAnimationsViewController.swift; sourceTree = "<group>"; };
 		9CC6BED41B18527D00110DEB /* DemoChainsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DemoChainsViewController.swift; sourceTree = "<group>"; };
 		9CC6BED61B18554E00110DEB /* DemoMultipleAnimationsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DemoMultipleAnimationsViewController.swift; sourceTree = "<group>"; };
-		9CFE78B51B0FE544006DBC7A /* EasyAnimation.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EasyAnimation.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -45,6 +36,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D3DB7C692E85D7030039628A /* EasyAnimation in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -54,7 +46,6 @@
 		9C2C93B81ADBC44400C56262 = {
 			isa = PBXGroup;
 			children = (
-				9CFE78B41B0FE544006DBC7A /* EasyAnimation */,
 				9C2C93C31ADBC44400C56262 /* DemoApp */,
 				9C2C93C21ADBC44400C56262 /* Products */,
 			);
@@ -86,16 +77,6 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
-		9C9A05DD1B13C3B80050DAEA /* RBBSpringAnimation */ = {
-			isa = PBXGroup;
-			children = (
-				9C9A05DE1B13C3B80050DAEA /* RBBBlockBasedArray.swift */,
-				9C9A05DF1B13C3B80050DAEA /* RBBLinearInterpolation.swift */,
-				9C9A05E01B13C3B80050DAEA /* RBBSpringAnimation.swift */,
-			);
-			path = RBBSpringAnimation;
-			sourceTree = "<group>";
-		};
 		9CC6BED81B185DF700110DEB /* Demos */ = {
 			isa = PBXGroup;
 			children = (
@@ -116,17 +97,6 @@
 				9C2C93C41ADBC44400C56262 /* Supporting Files */,
 			);
 			name = assets;
-			sourceTree = "<group>";
-		};
-		9CFE78B41B0FE544006DBC7A /* EasyAnimation */ = {
-			isa = PBXGroup;
-			children = (
-				9CFE78B51B0FE544006DBC7A /* EasyAnimation.swift */,
-				9C5B83BC1B148EA7008F2E79 /* EAAnimationFuture.swift */,
-				9C9A05DD1B13C3B80050DAEA /* RBBSpringAnimation */,
-			);
-			name = EasyAnimation;
-			path = ../EasyAnimation;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -170,10 +140,14 @@
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				English,
 				en,
 				Base,
 			);
 			mainGroup = 9C2C93B81ADBC44400C56262;
+			packageReferences = (
+				D3DB7C672E85D7030039628A /* XCLocalSwiftPackageReference "../../EasyAnimation" */,
+			);
 			productRefGroup = 9C2C93C21ADBC44400C56262 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -204,12 +178,7 @@
 				9CC6BED11B184C1200110DEB /* DemoLayerViewAnimationsViewController.swift in Sources */,
 				9C2C93C71ADBC44400C56262 /* AppDelegate.swift in Sources */,
 				9CC6BED71B18554E00110DEB /* DemoMultipleAnimationsViewController.swift in Sources */,
-				9C5B83BD1B148EA7008F2E79 /* EAAnimationFuture.swift in Sources */,
 				9CC6BED51B18527D00110DEB /* DemoChainsViewController.swift in Sources */,
-				9C9A05E31B13C3B80050DAEA /* RBBSpringAnimation.swift in Sources */,
-				9C9A05E11B13C3B80050DAEA /* RBBBlockBasedArray.swift in Sources */,
-				9CFE78B61B0FE544006DBC7A /* EasyAnimation.swift in Sources */,
-				9C9A05E21B13C3B80050DAEA /* RBBLinearInterpolation.swift in Sources */,
 				9CC6BED31B184FA300110DEB /* DemoSpringAnimationsViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -342,10 +311,17 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
 				INFOPLIST_FILE = DemoApp/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.underplot.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_VERSION = 4.2;
 			};
 			name = Debug;
@@ -354,11 +330,19 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
 				INFOPLIST_FILE = DemoApp/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.underplot.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 4.2;
 			};
 			name = Release;
@@ -385,6 +369,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		D3DB7C672E85D7030039628A /* XCLocalSwiftPackageReference "../../EasyAnimation" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../EasyAnimation;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D3DB7C682E85D7030039628A /* EasyAnimation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EasyAnimation;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9C2C93B91ADBC44400C56262 /* Project object */;
 }
